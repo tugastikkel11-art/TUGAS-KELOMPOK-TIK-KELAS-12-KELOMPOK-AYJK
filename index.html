@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Website Kucing Dunia</title>
+    <link rel="stylesheet" href="beranda.css">
+</head>
+<body>
+    <header>
+    <img src="images/mew.png" alt="Logo" class="logo">
+    <h1>PURPERFECT Production</h1>
+
+    <nav class="navbar">
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="subtema.html">Sub Tema</a></li>
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <section class="hero-section">
+            <h2>Misi Kami, Memberikan Kehidupan yang Lebih Baik untuk Kucing</h2>
+            <p>
+                Kami adalah komunitas pencinta kucing yang berdedikasi untuk menyelamatkan, merawat, dan menemukan rumah baru yang penuh kasih sayang bagi kucing-kucing yang membutuhkan. Bergabunglah bersama kami untuk membuat perbedaan.
+            </p>
+            <a href="tentang.html" class="button">Tentang Kami</a>
+            <a href="kontak.html" class="button secondary">Hubungi Kami</a>
+            <a href="program.html" class="button thrid">Program yang Terlaksana</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Website Kucing Dunia</p>
+    </footer>
+</body>
+<script>
+    document.getElementById("menu-toggle").addEventListener("click", function() {
+        document.getElementById("nav-links").classList.toggle("show");
+    });
+</script>
+
+</html>
